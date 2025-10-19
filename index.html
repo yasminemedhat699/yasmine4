@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>مطعم ياسمين — الموقع</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <h1>مطعم ياسمين</h1>
+                <p class="tag">ذوق، نكهة، تجربة</p>
+            </div>
+            <nav class="nav">
+                <a href="#home">الرئيسية</a>
+                <a href="#menu">القائمة</a>
+                <a href="#specials">العروض</a>
+                <a href="#reservation">الحجز</a>
+                <a href="#reviews">تقييمات</a>
+                <a href="#contact">تواصل</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <h2>مرحبًا بكم في مطعم ياسمين</h2>
+                <p>ذوق راقٍ، مكونات طازجة، وتجربة طعام لا تُنسى.</p>
+                <div class="hero-actions">
+                    <a class="btn" href="#menu">اطلع على القائمة</a>
+                    <a class="btn outline" href="#reservation">احجز طاولتك</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img alt="food hero" src="https://images.unsplash.com/photo-1543353071-087092ec3939?auto=format&fit=crop&w=1000&q=80">
+            </div>
+        </div>
+    </section>
+
+    <section class="container about">
+        <div class="about-card">
+            <h3>عن المطعم</h3>
+            <p>مطعم ياسمين يجمع بين الأصالة والحداثة في أطباق مميزة تُحضّر بعناية لتمنح زبائننا أفضل تجربة طعام.</p>
+        </div>
+    </section>
+
+    <section id="menu" class="container section">
+        <h2>قائمة الطعام</h2>
+        <div class="menu-filters">
+            <button class="filter-btn active" data-cat="all">الكل</button>
+            <button class="filter-btn" data-cat="starters">المقبلات</button>
+            <button class="filter-btn" data-cat="mains">الأطباق الرئيسية</button>
+            <button class="filter-btn" data-cat="desserts">الحلويات</button>
+            <button class="filter-btn" data-cat="drinks">المشروبات</button>
+        </div>
+        <div class="menu-grid" id="menuItems"></div>
+    </section>
+
+    <section id="specials" class="container section">
+        <h2>العروض الخاصة</h2>
+        <div class="special-grid" id="specialItems"></div>
+    </section>
+
+    <section id="reservation" class="container section">
+        <h2>احجز طاولتك</h2>
+        <form id="reservationForm" class="form-grid">
+            <input type="text" name="name" placeholder="الاسم" required>
+            <input type="tel" name="phone" placeholder="رقم الهاتف" required>
+            <input type="date" name="date" required>
+            <input type="time" name="time" required>
+            <textarea name="note" placeholder="ملاحظة (اختياري)"></textarea>
+            <button type="submit" class="btn">احجز الآن</button>
+        </form>
+        <p id="resMsg" class="feedback"></p>
+    </section>
+
+    <section id="qr" class="container section">
+        <h2>امسح الكود للوصول للقائمة على الهاتف</h2>
+        <div id="qrcode" class="qrcode-box"></div>
+        <p class="muted">امسح الكود بواسطة كاميرا هاتفك لفتح الموقع أو القائمة مباشرة.</p>
+    </section>
+
+    <section id="reviews" class="container section">
+        <h2>تقييمات العملاء</h2>
+        <div class="reviews-grid" id="reviewsList"></div>
+    </section>
+
+    <section id="contact" class="container section">
+        <h2>تواصل معنا</h2>
+        <div class="contact-grid">
+            <div>
+                <p><strong>هاتف:</strong> 0123456789</p>
+                <p><strong>العنوان:</strong> شارع المطاعم - القاهرة</p>
+                <p><strong>ساعات العمل:</strong> 10:00 — 23:00</p>
+            </div>
+            <div>
+                <form id="contactForm" class="form-grid">
+                    <input name="name" placeholder="اسمك" required>
+                    <input name="email" type="email" placeholder="بريدك الإلكتروني" required>
+                    <textarea name="message" placeholder="رسالتك" required></textarea>
+                    <button class="btn" type="submit">أرسل</button>
+                </form>
+                <p id="contactMsg" class="feedback"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> مطعم ياسمين — جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <!-- QR library + script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
